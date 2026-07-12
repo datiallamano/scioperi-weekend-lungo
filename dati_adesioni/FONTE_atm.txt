@@ -1,0 +1,10 @@
+PROVENIENZA DEI DATI
+====================
+Ente:          ATM - Azienda Trasporti Milanesi S.p.A.
+Dataset:       Adesione scioperi (pagina pubblica)
+URL:           https://www.atm.it/it/IlGruppo/personale/Pagine/Adesionescioperi.aspx
+Data accesso:  2026-07-12
+Metodo:        Download HTTP singolo, parsing della tabella HTML.
+               HTML grezzo conservato in atm_raw.html.
+Record:        92
+Note:          Percentuali di adesione dichiarate dall'azienda.

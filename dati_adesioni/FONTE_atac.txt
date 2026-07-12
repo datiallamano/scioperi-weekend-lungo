@@ -1,0 +1,11 @@
+PROVENIENZA DEI DATI
+====================
+Ente:          Roma Servizi per la Mobilita (per ATAC S.p.A.)
+Dataset:       Comunicati stampa con percentuale di adesione agli scioperi
+URL:           https://romamobilita.it (API: /wp-json/wp/v2/comunicato?search=adesione)
+Data accesso:  2026-07-12
+Metodo:        API REST WordPress, percentuale estratta dal titolo del
+               comunicato (fallback: testo). JSON grezzo in atac_raw.json.
+Record:        50
+Note:          Percentuali dichiarate dall'azienda. La data dello sciopero
+               e' la data di pubblicazione del comunicato (stesso giorno).
