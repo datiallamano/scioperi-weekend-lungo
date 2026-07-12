@@ -23,9 +23,9 @@ Quello che resta sempre disponibile è il weekend ordinario. Il venerdì non è 
 
 ## Il lunedì che avanza
 
-Il volume totale non cresce: tra 420 e 510 scioperi effettuati l'anno per tutto il periodo, con l'unica flessione nel 2020 (284, l'anno del Covid). Quello che cambia è *dove* si collocano. Il venerdì è fermo — era già al 38,2% nel 2014, non ha margine di crescita — ma il lunedì sale: la regressione logistica sull'anno dà un trend positivo netto (p = 0,0006), e il blocco venerdì-lunedì (weekend incluso) passa dal 62% del quadriennio 2014–2017 al 71% del 2022–2025. A parità di scioperi, la loro collocazione converge sempre più attorno al fine settimana. Saturato il venerdì, si colonizza il lunedì.
+Il volume totale non cresce: tra 420 e 510 scioperi effettuati l'anno per tutto il periodo, con l'unica flessione nel 2020 (284, l'anno del Covid). Quello che cambia è *dove* si collocano. Il venerdì è fermo — era già al 38,2% nel 2014, non ha margine di crescita — ma il lunedì sale: la regressione logistica sull'anno dà un trend positivo netto (p = 0,0006), e il blocco venerdì–lunedì (sabato e domenica inclusi) passa dal 62% del quadriennio 2014–2017 al 71% del 2022–2025. A parità di scioperi, la loro collocazione converge sempre più attorno al fine settimana. Saturato il venerdì, si colonizza il lunedì.
 
-## La controprova: bus e metro risparmiano il weekend, i treni lo colpiscono
+## La controprova: bus e metro risparmiano sabato e domenica, i treni li colpiscono
 
 C'è un'obiezione seria alla tesi del weekend lungo: forse si sciopera di venerdì non perché è comodo, ma perché è il giorno in cui lo sciopero fa più male alla controparte. I dati permettono di verificarlo, perché due comparti dello stesso settore hanno un rapporto opposto con il fine settimana.
 
@@ -36,7 +36,7 @@ C'è un'obiezione seria alla tesi del weekend lungo: forse si sciopera di venerd
 | **Venerdì+Lunedì** | **61,6%** | 39,1% |
 | Sabato+Domenica | **8,3%** | **27,7%** |
 
-Nel TPL — dove il sabato e la domenica il servizio è ridotto e il turno festivo è il meno ambito — il weekend è quasi intoccato e sei scioperi su dieci cadono venerdì o lunedì. Nel ferroviario — dove il weekend è il picco dei viaggiatori — si sciopera anche di sabato e domenica, più che in qualunque altro comparto. Stessa legge, spesso le stesse sigle: la data segue la convenienza di chi sciopera, non la massimizzazione della vertenza.
+Nel TPL — dove di sabato e domenica il servizio è ridotto e il turno festivo è il meno ambito — quei due giorni sono quasi intoccati, e sei scioperi su dieci cadono venerdì o lunedì. Nel ferroviario — dove sabato e domenica sono il picco dei viaggiatori — è proprio lì che si sciopera, più che in qualunque altro comparto. Stessa legge, spesso le stesse sigle: la data segue la convenienza di chi sciopera, non la massimizzazione della vertenza.
 
 E la conferma arriva dalla *durata*. Il 43% degli scioperi dura al massimo 4 ore, ma le ore non sono distribuite a caso: nel TPL **lo sciopero di venerdì o lunedì è di giornata intera nel 41–42% dei casi, quello di giovedì solo nel 29%**. Dove il giorno allunga il weekend si sciopera tutto il giorno; a metà settimana, quando il giorno non regala nulla, si preferisce l'astensione di poche ore. Anche l'intensità dello sciopero, non solo la sua data, segue il calendario del fine settimana.
 
@@ -48,7 +48,7 @@ E il pattern del TPL è ovunque lo stesso: negli undici bacini provinciali con a
 
 C'è un secondo indicatore, meno visibile del venerdì ma forse più eloquente: **tra il 30% e il 38% delle proclamazioni viene revocato** prima della data (TPL 30,3%, ferroviario 38,0%), una quota stabile da dodici anni. Quasi quattro proclamazioni ferroviarie su dieci non diventano mai sciopero: si proclama per trattare, non per fermarsi. Lo sciopero funziona qui come minaccia a costo zero — per chi lo proclama. Il costo lo paga l'utente, che riorganizza la propria settimana attorno a scioperi che poi non avvengono.
 
-Anche gli scioperi revocati cadono negli stessi giorni di quelli effettuati: nel TPL, sei su dieci in venerdì o lunedì. E c'è un dettaglio rivelatore: il venerdì è il giorno che, una volta proclamato, viene ritirato meno di tutti (31,6% di revoche), il sabato quello ritirato di più (40,3%). Quando si tratta, si rinuncia volentieri allo sciopero che cade nel weekend — quello che il fine settimana lo *costa* — e molto meno a quello del venerdì, che il fine settimana lo *allunga*.
+Anche gli scioperi revocati cadono negli stessi giorni di quelli effettuati: nel TPL, sei su dieci in venerdì o lunedì. E c'è un dettaglio rivelatore: il venerdì è il giorno che, una volta proclamato, viene ritirato meno di tutti (31,6% di revoche), il sabato quello ritirato di più (40,3%). Quando si tratta, si rinuncia volentieri allo sciopero di sabato o domenica — quello che il fine settimana lo *costa* — e molto meno a quello del venerdì, che lo *allunga*.
 
 ## Lo Stato interviene (quasi) mai
 
@@ -70,6 +70,16 @@ Il vuoto statistico non è un dettaglio. **L'ISTAT ha interrotto nel 2010 la ril
 
 Questi dati non dicono che le vertenze del trasporto pubblico siano pretestuose: su salari, appalti e condizioni di lavoro i problemi sono reali. Dicono una cosa diversa: che la collocazione degli scioperi è sistematicamente ottimizzata su una convenienza privata — il weekend lungo di chi sciopera, la minaccia revocabile — e non sul merito. È la traiettoria di uno strumento che si consuma: uno sciopero a settimana, prevedibilmente di venerdì, prevedibilmente revocabile, smette di essere un segnale e diventa rumore. L'utente non si chiede più "perché scioperano?" ma "come mi organizzo venerdì?". E quando lo strumento sarà servito a tutti tranne che a segnalare un conflitto vero, a rimetterci saranno i lavoratori che di quel conflitto avranno davvero bisogno.
 
+## Una previsione, per chi vuole verificare
+
+Le statistiche sul passato si possono sempre sospettare. Le previsioni no: o si avverano o no. Chiudiamo quindi con un piccolo esperimento, con le regole fissate ora.
+
+**La regola.** Consideriamo i primi 20 scioperi del trasporto pubblico locale che verranno *proclamati* dopo il 22 luglio 2026, e per ciascuno guardiamo il giorno della settimana per cui è convocato — qualunque cosa accada poi, effettuato o revocato (la collocazione si sceglie al momento della proclamazione).
+
+**La previsione.** Gli scioperi collocati di venerdì o lunedì saranno più numerosi di quelli collocati tra martedì e giovedì.
+
+Non è una previsione coraggiosa quanto sembra, ed è questo il punto: se la collocazione fosse casuale, avrebbe il **18,4%** di probabilità di avverarsi (due giorni contro tre); con le frequenze osservate negli ultimi dodici anni ne ha il **92,1%**. Nel repository ci sono lo script che aggiorna il conteggio dai dati MIT e un piccolo calcolatore per rifare i conti — o inventare regole diverse — da soli. Se la previsione fallisce, lo si leggerà lì prima che altrove.
+
 ---
 
 ## Le obiezioni, una per una
@@ -78,7 +88,13 @@ Questi dati non dicono che le vertenze del trasporto pubblico siano pretestuose:
 Vero per gli scioperi effettuati, ed è giusto ricordarlo. Ma tre numeri ridimensionano l'obiezione. Primo: **il 43% degli scioperi dura al massimo 4 ore** — la trattenuta è una frazione della giornata, non lo stipendio intero. Secondo: nel TPL lo sciopero si allunga proprio a ridosso del weekend — **di venerdì e lunedì è di giornata intera nel 41–42% dei casi, il giovedì solo nel 29%**: dove il giorno regala il weekend si sciopera tutto il giorno, a metà settimana poche ore. Terzo: **un terzo delle proclamazioni viene revocato**, e una minaccia ritirata non costa nulla. La trattenuta, comunque, è identica il martedì e il venerdì: spiega il costo dello sciopero, non il suo calendario.
 
 **"Si sciopera di venerdì perché massimizza la pressione."**
-Se la data fosse scelta per massimizzare la pressione, tre cose sarebbero diverse. Primo: nel TPL si sciopererebbe anche nel weekend, quando viaggia chi non ha alternative — invece il weekend è quasi intoccato (8%), mentre nel ferroviario, dove uno sciopero di sabato o domenica colpisce davvero i viaggiatori, il weekend si sciopera eccome (28%). Secondo: il "giorno che fa più male" varierebbe tra città, aziende e vertenze — invece è lo stesso ovunque, da tredici anni, da Bolzano a Catania. Terzo: se il venerdì fosse l'arma più efficace, sarebbe la prima cosa a cui rinunciare in cambio di concessioni — invece è il giorno che si revoca **meno** di tutti (31,6%, contro il 40,3% del sabato). Quando colpire dove fa male conviene anche a chi sciopera, nei dati si vede; il venerdì non è quel caso.
+Se il criterio fosse davvero "fare più danno possibile", nei dati vedremmo tre cose. Non ne vediamo nessuna.
+
+Primo: ogni comparto colpirebbe il proprio giorno di punta. Per i treni i giorni di massimo danno sono il sabato e la domenica — e infatti è lì che i treni scioperano più di ogni altro comparto (28%). Ma bus e metro, che pure hanno passeggeri in quei due giorni, non li toccano quasi mai (8%). La differenza non sta nei passeggeri: sta nel fatto che a chi guida un bus lo sciopero del venerdì regala il weekend lungo, quello del sabato no.
+
+Secondo: il "giorno che fa più danno" cambierebbe da città a città e da vertenza a vertenza — a Milano un giorno, a Catania un altro. Invece è sempre venerdì, ovunque, da tredici anni.
+
+Terzo: in una trattativa si scambia l'arma migliore in cambio delle concessioni migliori. Se il venerdì fosse l'arma più efficace, sarebbe il primo sciopero a essere revocato per ottenere qualcosa. Succede l'esatto contrario: il venerdì è il giorno che si revoca meno di tutti (31,6%), il sabato quello che si revoca di più (40,3%).
 
 **"Ma le rivendicazioni sono reali: salari, appalti, sicurezza."**
 Probabilmente sì, e questo articolo non le discute né le sminuisce. Il punto è un altro: una vertenza vera spiega *se* si sciopera, non perché la data cada di venerdì a Roma come a Bolzano, nel 2014 come nel 2025, con qualunque sigla e contro qualunque controparte. Il merito non ha un giorno della settimana preferito; questi scioperi sì.
@@ -104,4 +120,4 @@ I dati sono l'archivio pubblico del MIT — tutte le 8.175 proclamazioni dal 201
 
 **Cosa i dati non dimostrano.** (1) Le motivazioni non sono pubbliche per singolo sciopero: l'assenza di legame tra data e merito è inferita dall'uniformità del comportamento, non osservata direttamente. (2) Il calendario dei singoli bacini non è saturo (Roma ha ~12 giorni di sciopero TPL l'anno contro un tetto teorico di ~36 imposto dalla rarefazione): la stabilità del totale annuo non va letta come "massimo consentito". (3) I tassi di adesione non esistono a livello nazionale: le serie di ATM e ATAC usate qui sono dichiarazioni aziendali e vanno lette come tali. (4) Il conteggio delle precettazioni è una stima per difetto.
 
-**Test statistici.** Uniformità settimanale: chi-quadrato, χ² = 2132, df = 6, p < 2,2×10⁻¹⁶. Trend lunedì e blocco ven–lun: regressione logistica sull'anno, 2014–2025 (lunedì p = 0,0006; ven–lun incl. weekend p < 0,0001).
+**Test statistici.** Uniformità settimanale: chi-quadrato, χ² = 2132, df = 6, p < 2,2×10⁻¹⁶. Trend lunedì e blocco venerdì–lunedì: regressione logistica sull'anno, 2014–2025 (lunedì p = 0,0006; blocco ven+sab+dom+lun p < 0,0001).

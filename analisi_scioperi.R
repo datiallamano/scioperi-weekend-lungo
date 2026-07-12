@@ -806,6 +806,61 @@ analizza_adesioni <- function(path = "dati_adesioni/atm_adesioni.csv",
               test_venerdi = test))
 }
 
+#' Probabilità della "previsione falsificabile" pubblicata nell'articolo:
+#' tra i prossimi n scioperi TPL proclamati, quelli collocati di venerdì o
+#' lunedì saranno più numerosi di quelli collocati tra martedì e giovedì?
+#' Calcolo esatto (multinomiale) sotto due ipotesi: frequenze storiche delle
+#' proclamazioni TPL (tutti gli stati: la collocazione si sceglie alla
+#' proclamazione) e collocazione casuale uniforme (2 giorni su 7 vs 3 su 7).
+analizza_previsione <- function(df, n_scommessa = 20) {
+
+  if (!"settore" %in% names(df)) {
+    cat("\n[INFO] Colonna 'settore' non disponibile: analisi previsione saltata\n")
+    return(invisible(NULL))
+  }
+
+  cat("\n=== PREVISIONE FALSIFICABILE (probabilità) ===\n\n")
+
+  gs <- df %>%
+    filter(settore == "Trasporto pubblico locale") %>%
+    mutate(gs = wday(parse_data(data), week_start = 1)) %>%
+    filter(!is.na(gs)) %>%
+    pull(gs)
+
+  p_storico <- c(venlun    = mean(gs %in% c(1, 5)),
+                 margiogio = mean(gs %in% 2:4),
+                 sabdom    = mean(gs %in% 6:7))
+  p_caso <- c(venlun = 2/7, margiogio = 3/7, sabdom = 2/7)
+
+  cat(sprintf("Proclamazioni TPL usate: %d\n", length(gs)))
+  cat(sprintf("Frequenze storiche: ven+lun %.1f%% | mar-gio %.1f%% | sab+dom %.1f%%\n\n",
+              p_storico[1] * 100, p_storico[2] * 100, p_storico[3] * 100))
+
+  # P(X_venlun > X_margiogio) su n estrazioni, multinomiale esatta
+  prob_vittoria <- function(p, n) {
+    tot <- 0
+    for (k1 in 0:n) {
+      for (k2 in 0:(n - k1)) {
+        if (k1 > k2) tot <- tot + dmultinom(c(k1, k2, n - k1 - k2), prob = p)
+      }
+    }
+    tot
+  }
+
+  p_win_storico <- prob_vittoria(p_storico, n_scommessa)
+  p_win_caso    <- prob_vittoria(p_caso, n_scommessa)
+
+  cat(sprintf("Regola: su %d proclamazioni, scioperi ven+lun > scioperi mar-gio\n",
+              n_scommessa))
+  cat(sprintf("  P(previsione corretta) se la collocazione è CASUALE:  %.1f%%\n",
+              p_win_caso * 100))
+  cat(sprintf("  P(previsione corretta) con le frequenze STORICHE:     %.1f%%\n",
+              p_win_storico * 100))
+
+  return(list(n = n_scommessa, p_storico = p_storico,
+              p_win_storico = p_win_storico, p_win_caso = p_win_caso))
+}
+
 # =============================================================================
 # FUNZIONI DI VISUALIZZAZIONE
 # =============================================================================
@@ -1306,6 +1361,8 @@ main <- function() {
   risultati_revoche <- analizza_revoche(df)
   risultati_precettazioni <- analizza_precettazioni(df)
 
+  risultati_previsione <- analizza_previsione(df)
+
   # Adesioni aziendali (fonti esterne, se scaricate)
   risultati_adesioni <- list(
     analizza_adesioni("dati_adesioni/atm_adesioni.csv", "ATM Milano"),
@@ -1414,6 +1471,14 @@ main <- function() {
     print(as.data.frame(risultati_precettazioni$per_anno), row.names = FALSE)
     cat(sprintf("\nScioperi precettati non effettuati: %.1f%%\n",
                 risultati_precettazioni$esiti$pct_non_effettuati))
+  }
+  if (!is.null(risultati_previsione)) {
+    cat("\n--- PREVISIONE FALSIFICABILE ---\n")
+    cat(sprintf(paste0("Su %d proclamazioni TPL future: P(ven+lun > mar-gio)\n",
+                       "  collocazione casuale: %.1f%% | frequenze storiche: %.1f%%\n"),
+                risultati_previsione$n,
+                risultati_previsione$p_win_caso * 100,
+                risultati_previsione$p_win_storico * 100))
   }
   for (ra in risultati_adesioni) {
     cat(sprintf("\n--- ADESIONI %s (dichiarate dall'azienda) ---\n",

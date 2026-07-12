@@ -1,6 +1,6 @@
 =============================================================================
 REPORT STATISTICO - ANALISI SCIOPERI DEI TRASPORTI ITALIANI
-Data generazione: 2026-07-12 14:53:10.148673
+Data generazione: 2026-07-12 18:38:17.593014
 =============================================================================
 
 --- FONTE DEI DATI ---
@@ -156,6 +156,10 @@ Per anno:
  2026 10
 
 Scioperi precettati non effettuati: 52.1%
+
+--- PREVISIONE FALSIFICABILE ---
+Su 20 proclamazioni TPL future: P(ven+lun > mar-gio)
+  collocazione casuale: 18.4% | frequenze storiche: 92.1%
 
 --- ADESIONI ATM MILANO (dichiarate dall'azienda) ---
     giorno  n pct_scioperi media mediana
