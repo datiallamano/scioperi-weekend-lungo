@@ -1,6 +1,14 @@
-# Analisi Scioperi nei Trasporti Italiani
+# Il weekend lungo dello sciopero: analisi degli scioperi nei trasporti italiani
 
-Questo pacchetto contiene script per scaricare e analizzare i dati degli scioperi dal sito del MIT e altre fonti.
+Dodici anni di dati del Ministero delle Infrastrutture e dei Trasporti
+(8.201 proclamazioni, 04/01/2014 - 21/07/2026): il 34,4% degli scioperi
+effettuati nei trasporti cade di venerdì (atteso casuale: 14,3%), in ognuno
+dei tredici anni osservati. Questo repository contiene i dati, il codice e
+l'articolo completo: ogni numero si rigenera con un comando.
+
+- **Articolo**: [articolo/bozza_articolo.md](articolo/bozza_articolo.md) (anche in [PDF](articolo/bozza_articolo.pdf))
+- **Previsione falsificabile e calcolatore**: [previsione/](previsione/) ([calcolatore online](https://datiallamano.github.io/scioperi-weekend-lungo/previsione/calcolatore.html))
+- **Report statistico completo**: [output_scioperi/report_statistico.txt](output_scioperi/report_statistico.txt)
 
 ## 📋 Requisiti
 
@@ -115,7 +123,7 @@ nessun dato esterno o stimato, ogni numero è verificabile dalla fonte originale
 
 ### 5. Precettazioni
 - Ordinanze ministeriali/prefettizie (riduzione durata, differimento)
-  estratte dalla colonna `note` del MIT — stima per difetto
+  estratte dalla colonna `note` del MIT (stima per difetto)
 - Da eseguire sul dataset grezzo (`analizza_precettazioni()`), prima
   del filtro sugli effettuati
 
@@ -238,6 +246,34 @@ edita il vettore `fisse` in `festivita_italiane()`.
 - Dataset 5000 scioperi: ~15 secondi
 - Grafici: ~10 secondi totali
 
+## 📰 Per la stampa
+
+Numeri chiave, tutti riproducibili con `Rscript analisi_scioperi.R`
+(dettaglio in [output_scioperi/report_statistico.txt](output_scioperi/report_statistico.txt)):
+
+- Il **34,4%** degli scioperi effettuati nei trasporti cade di venerdì
+  (atteso casuale: 14,3%); il lunedì è secondo con il 18,9%. Chi-quadrato:
+  p < 2,2e-16. Il venerdì è il giorno più scioperato in ognuno dei 13 anni.
+- Non sono i ponti festivi (vietati per legge): solo il 4,3% dei venerdì di
+  sciopero è vicino a una festività.
+- Bus e metro evitano il weekend (8,3% degli scioperi di sabato-domenica);
+  i treni lo colpiscono (27,7%).
+- Una proclamazione su tre viene revocata prima della data; il venerdì è il
+  giorno che si revoca meno (31,7%), il sabato quello che si revoca di più
+  (40,3%).
+- Dove le adesioni sono pubbliche (ATM Milano, ATAC Roma) il venerdì non è
+  meno partecipato degli altri giorni (p=0,17 e p=0,90).
+
+Le figure in `output_scioperi/` sono liberamente riutilizzabili citando
+"Dati alla mano" con link a questo repository (CC BY 4.0). Contatto:
+datiallamano@proton.me.
+
+## 📜 Licenza
+
+Codice: [MIT](LICENSE). Testi e figure: CC BY 4.0 (attribuzione
+"Dati alla mano" + link al repository). I dati provengono dall'archivio
+pubblico del MIT e sono ridistribuiti per sola verificabilità.
+
 ## 🤝 Contributi
 
 Per migliorare lo script:
@@ -256,7 +292,6 @@ In caso di problemi:
 
 ---
 
-**Versione:** 1.0  
-**Data:** Maggio 2026  
-**Licenza:** MIT  
-**Autore:** Analisi basata su documento ricerca scioperi trasporti IT
+**Versione:** 1.1 (dataset aggiornato al 21/07/2026)  
+**Licenza:** codice MIT, contenuti CC BY 4.0  
+**Autore:** Dati alla mano (datiallamano@proton.me)

@@ -3,10 +3,10 @@ PROVENIENZA DEI DATI
 Ente:          Ministero delle Infrastrutture e dei Trasporti (MIT)
 Dataset:       Archivio Scioperi dei Trasporti
 URL:           https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca
-Copertura:     01/01/2014 - 2026-07-12
-Data accesso:  2026-07-12
+Copertura:     01/01/2014 - 2026-07-21
+Data accesso:  2026-07-21
 Metodo:        Raccolta automatizzata via POST HTTP in finestre da 6 mesi
                (il server MIT va in out-of-memory con range superiori)
-Record totali: 8175
+Record totali: 8201
 Note:          Archivio pubblico MIT disponibile dal 01/01/2014.
                I dati includono scioperi proclamati, effettuati e revocati.

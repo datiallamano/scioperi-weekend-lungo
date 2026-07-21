@@ -1,6 +1,6 @@
 =============================================================================
 REPORT STATISTICO - ANALISI SCIOPERI DEI TRASPORTI ITALIANI
-Data generazione: 2026-07-12 18:38:17.593014
+Data generazione: 2026-07-21 09:40:56.366469
 =============================================================================
 
 --- FONTE DEI DATI ---
@@ -9,27 +9,27 @@ Dataset:   Archivio Scioperi dei Trasporti
 URL:       https://scioperi.mit.gov.it/mit2/public/scioperi/ricerca
 Note:      Archivio pubblico MIT, disponibile dal 01/01/2014.
            Raccolta automatizzata via POST HTTP (finestre da 6 mesi).
-           Data accesso:  2026-07-12
+           Data accesso:  2026-07-21
 
-Dataset: 5381 scioperi
-Periodo: 2014-01-08 → 2026-07-11
+Dataset: 5391 scioperi
+Periodo: 2014-01-08 → 2026-07-20
 
 --- DISTRIBUZIONE GIORNALIERA ---
   giorno_settimana_ita    n percentuale
-1               Lunedì 1015   18.862665
-2              Martedì  672   12.488385
-3            Mercoledì  482    8.957443
-4              Giovedì  569   10.574243
-5              Venerdì 1850   34.380227
-6               Sabato  416    7.730905
-7             Domenica  377    7.006133
+1               Lunedì 1021   18.938972
+2              Martedì  672   12.465220
+3            Mercoledì  483    8.959377
+4              Giovedì  569   10.554628
+5              Venerdì 1852   34.353552
+6               Sabato  417    7.735114
+7             Domenica  377    6.993137
 
 --- TEST CHI-QUADRATO ---
 
 	Chi-squared test for given probabilities
 
 data:  dist_giorni$n
-X-squared = 2132.3, df = 6, p-value < 2.2e-16
+X-squared = 2136.2, df = 6, p-value < 2.2e-16
 
 
 --- TREND ANNUALE ---
@@ -46,7 +46,7 @@ X-squared = 2132.3, df = 6, p-value < 2.2e-16
 10 2023 445  -4.506438
 11 2024 423  -4.943820
 12 2025 358 -15.366430
-13 2026 216 -39.664804
+13 2026 226 -36.871508
 
 --- TREND DELLA COLLOCAZIONE (regressione logistica, anni completi) ---
 venerdi   : coeff/anno = -0.0006  p = 0.9461
@@ -61,7 +61,7 @@ Primo vs ultimo quadriennio completo:
 --- COMPARTI E BACINI (settori originali, effettuati) ---
                    settore    n gg_sciopero_anno pct_ven pct_lun pct_venlun
                Ferroviario  736             35.1    25.5    13.6       39.1
- Trasporto pubblico locale 2509             78.2    36.7    25.0       61.6
+ Trasporto pubblico locale 2518             78.4    36.6    25.1       61.7
  pct_sabdom
        27.7
         8.3
@@ -72,60 +72,60 @@ Bacini TPL (province):
     Napoli 229    10.6    44.1    21.8       65.9
     Torino 108     5.5    39.8    19.4       59.3
       Bari  86     5.5    39.5    26.7       66.3
+    Genova  68     6.4    23.5    19.1       42.6
     Milano  66     4.6    40.9    21.2       62.1
-    Genova  65     6.2    23.1    16.9       40.0
    Bolzano  60     5.2    38.3    21.7       60.0
    Cosenza  60     3.7    26.7    38.3       65.0
    Catania  59     4.0    37.3    45.8       83.1
-   Firenze  57     3.5    29.8    24.6       54.4
+   Firenze  59     3.5    28.8    27.1       55.9
    Palermo  52     3.9    32.7    42.3       75.0
 
 --- DURATA DEGLI SCIOPERI (dalla colonna 'modalita') ---
       tipo_durata    n  pct
-     Fino a 4 ore 2306 42.9
-  Giornata intera 1991 37.0
-         5-23 ore  872 16.2
- Non classificata  212  3.9
+     Fino a 4 ore 2311 42.9
+  Giornata intera 1994 37.0
+         5-23 ore  873 16.2
+ Non classificata  213  4.0
 
 Durata per giorno della settimana (TPL):
     giorno   n pct_max4h pct_giornata
-    Lunedì 622      52.1         40.8
+    Lunedì 628      52.2         40.6
    Martedì 288      59.7         30.9
  Mercoledì 219      55.7         37.9
    Giovedì 243      66.3         29.2
-   Venerdì 917      52.9         41.9
-    Sabato 159      56.6         34.6
+   Venerdì 918      52.8         41.9
+    Sabato 160      56.9         34.4
   Domenica  49      55.1         42.9
 
 --- REVOCHE ---
-Quota proclamazioni revocate/sospese/differite: 34.2%
+Quota proclamazioni revocate/sospese/differite: 34.3%
 
 Distribuzione settimanale per esito (%):
     giorno Effettuato Revocato
-    Lunedì       18.9     20.2
-   Martedì       12.5     12.0
- Mercoledì        9.0      8.4
+    Lunedì       18.9     20.1
+   Martedì       12.5     12.2
+ Mercoledì        9.0      8.5
    Giovedì       10.6     10.8
-   Venerdì       34.4     30.6
-    Sabato        7.7     10.1
+   Venerdì       34.4     30.5
+    Sabato        7.7     10.0
   Domenica        7.0      7.8
 
 Quota di revoca per giorno proclamato:
     giorno proclamazioni pct_revocate
-    Lunedì          1579         35.7
-   Martedì          1007         33.3
- Mercoledì           718         32.9
+    Lunedì          1586         35.6
+   Martedì          1016         33.9
+ Mercoledì           721         33.0
    Giovedì           872         34.7
-   Venerdì          2706         31.6
-    Sabato           697         40.3
-  Domenica           596         36.7
+   Venerdì          2710         31.7
+    Sabato           699         40.3
+  Domenica           597         36.9
 
-Chi-quadrato effettuati vs revocati: X2=23.9, p=0.000541
+Chi-quadrato effettuati vs revocati: X2=23.4, p=0.000682
 
 Revoche nei comparti principali:
                    settore proclamazioni pct_revocati pct_venlun_revocati
-               Ferroviario          1188         38.0                40.0
- Trasporto pubblico locale          3598         30.3                59.9
+               Ferroviario          1189         38.1                40.0
+ Trasporto pubblico locale          3609         30.2                59.8
 
 --- PRECETTAZIONI (ordinanze annotate dal MIT, stima per difetto) ---
  autorita                tipo_ordinanza  n
