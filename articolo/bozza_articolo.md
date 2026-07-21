@@ -106,7 +106,7 @@ E qui nessuno lo mette in discussione. In discussione è un modo di esercitarlo 
 A livello nazionale il dato non esiste: nessuna fonte pubblica sistematica riporta i tassi di adesione. Ma dove le aziende li pubblicano, l'obiezione si può testare, e non regge. [ATM Milano espone data, sigla e adesione di ogni sciopero dal 2016](https://www.atm.it/it/IlGruppo/personale/Pagine/Adesionescioperi.aspx): su 92 scioperi, l'adesione di quelli di venerdì (mediana 15,3%) non è inferiore agli altri giorni (13,9%; Wilcoxon, p=0,17). [ATAC Roma comunica le adesioni dal 2014](https://romamobilita.it/comunicato/sciopero-generale-adesione-personale-atac-al-273/): su 50 scioperi, venerdì al 21,8% contro 23,3% degli altri giorni (p=0,90), statisticamente indistinguibili. Nelle due maggiori città, peraltro, il venerdì assorbe rispettivamente il 58% e il 46% degli scioperi. Chi partecipa lo fa di venerdì quanto negli altri giorni; l'obiezione, dove è misurabile, cita un fenomeno che non esiste. Nel resto d'Italia, e in tutto il gruppo FS che non pubblica nulla, resta non verificabile.
 
 **"State scegliendo i dati che vi fanno comodo."**
-I dati sono l'archivio pubblico del MIT (tutte le 8.201 proclamazioni dal 2014, non un campione) e ogni numero di questo articolo si rigenera con un comando dalla pipeline pubblicata insieme ai dati. Chiunque può rifare i conti, con i nostri stessi strumenti, e smentirci. È esattamente l'invito.
+I dati sono l'archivio pubblico del MIT (tutte le 8.201 proclamazioni dal 2014, non un campione) e ogni numero di questo articolo si rigenera con un comando dalla pipeline pubblicata insieme ai dati. Chiunque può rifare gli stessi conti con gli stessi strumenti e controllare se tornano.
 
 ---
 
@@ -121,3 +121,5 @@ I dati sono l'archivio pubblico del MIT (tutte le 8.201 proclamazioni dal 2014, 
 **Cosa i dati non dimostrano.** (1) Le motivazioni non sono pubbliche per singolo sciopero: l'assenza di legame tra data e merito è inferita dall'uniformità del comportamento, non osservata direttamente. (2) Il calendario dei singoli bacini non è saturo (Roma ha ~12 giorni di sciopero TPL l'anno contro un tetto teorico di ~36 imposto dalla rarefazione): la stabilità del totale annuo non va letta come "massimo consentito". (3) I tassi di adesione non esistono a livello nazionale: le serie di ATM e ATAC usate qui sono dichiarazioni aziendali e vanno lette come tali. (4) Il conteggio delle precettazioni è una stima per difetto.
 
 **Test statistici.** Uniformità settimanale: chi-quadrato, χ² = 2136, df = 6, p < 2,2×10⁻¹⁶. Trend lunedì e blocco venerdì–lunedì: regressione logistica sull'anno, 2014–2025 (lunedì p = 0,0006; blocco ven+sab+dom+lun p < 0,0001).
+
+**Redazione.** Il testo è stato scritto con l'assistenza di strumenti di intelligenza artificiale; ogni fonte, ogni dato e ogni calcolo citati sono stati verificati direttamente prima della pubblicazione.
